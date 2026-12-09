@@ -2,7 +2,7 @@ pipeline {
     agent { label 'Node' }
 
     environment {
-        DOCKER_USER  = "your-dockerhub-username"
+        DOCKER_USER  = "yash7689"
         IMAGE_TAG    = "${BUILD_NUMBER}"
         CLUSTER_NAME = "wanderlust"
         AWS_REGION   = "ap-south-1"
